@@ -19,7 +19,28 @@ STEP-4: Arrange the characters of the keyword in sorted order and the correspond
 STEP-5: Read the characters row wise or column wise in the former order to get the cipher text.
 
 # PROGRAM
+```
+#include <string.h> 
+int main() 
+{ 
+    char s[100]; 
+    int i; 
+    printf("Enter Plain Text: "); 
+    scanf("%s", s); 
+    printf("Cipher Text: "); 
+    for(i = 0; i < strlen(s); i += 2) 
+        printf("%c", s[i]); 
+    for(i = 1; i < strlen(s); i += 2) 
+        printf("%c", s[i]) 
+   return 0; 
+} 
 
+```
 # OUTPUT
 
+<img width="257" height="117" alt="image" src="https://github.com/user-attachments/assets/22edc25d-fdee-48c7-b94f-60972d8e751c" />
+
+
 # RESULT
+Thus, the program was successfully executed.
+
